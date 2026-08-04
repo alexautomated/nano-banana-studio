@@ -1,0 +1,634 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$description": "Tokens extracted from the Creator MUI theme (light mode). Source: frontend/styles/theme/.",
+  "color": {
+    "primary": {
+      "main": {
+        "$value": "#F5B942",
+        "$type": "color"
+      },
+      "light": {
+        "$value": "#FADCA0",
+        "$type": "color"
+      },
+      "dark": {
+        "$value": "rgb(171, 129, 46)",
+        "$type": "color"
+      },
+      "contrastText": {
+        "$value": "rgba(0, 0, 0, 0.87)",
+        "$type": "color"
+      }
+    },
+    "secondary": {
+      "main": {
+        "$value": "#000000",
+        "$type": "color"
+      },
+      "light": {
+        "$value": "#7F7F7F",
+        "$type": "color"
+      },
+      "dark": {
+        "$value": "rgb(0, 0, 0)",
+        "$type": "color"
+      },
+      "contrastText": {
+        "$value": "#fff",
+        "$type": "color"
+      }
+    },
+    "tertiary": {
+      "main": {
+        "$value": "#635FF6",
+        "$type": "color"
+      },
+      "light": {
+        "$value": "#E9EAFE",
+        "$type": "color"
+      }
+    },
+    "reverse": {
+      "main": {
+        "$value": "#FFFFFF",
+        "$type": "color"
+      },
+      "light": {
+        "$value": "#FFFFFF",
+        "$type": "color"
+      }
+    },
+    "error": {
+      "main": {
+        "$value": "#F44B4B",
+        "$type": "color"
+      },
+      "light": {
+        "$value": "#F9A5A5",
+        "$type": "color"
+      },
+      "dark": {
+        "$value": "rgb(170, 52, 52)",
+        "$type": "color"
+      },
+      "contrastText": {
+        "$value": "#fff",
+        "$type": "color"
+      }
+    },
+    "warning": {
+      "main": {
+        "$value": "#FF8620",
+        "$type": "color"
+      },
+      "light": {
+        "$value": "#FFC28F",
+        "$type": "color"
+      },
+      "dark": {
+        "$value": "rgb(178, 93, 22)",
+        "$type": "color"
+      },
+      "contrastText": {
+        "$value": "rgba(0, 0, 0, 0.87)",
+        "$type": "color"
+      }
+    },
+    "info": {
+      "main": {
+        "$value": "#0288d1",
+        "$type": "color"
+      },
+      "light": {
+        "$value": "#03a9f4",
+        "$type": "color"
+      },
+      "dark": {
+        "$value": "#01579b",
+        "$type": "color"
+      },
+      "contrastText": {
+        "$value": "#fff",
+        "$type": "color"
+      }
+    },
+    "success": {
+      "main": {
+        "$value": "#5CB85C",
+        "$type": "color"
+      },
+      "light": {
+        "$value": "#ADDBAD",
+        "$type": "color"
+      },
+      "dark": {
+        "$value": "rgb(64, 128, 64)",
+        "$type": "color"
+      },
+      "contrastText": {
+        "$value": "rgba(0, 0, 0, 0.87)",
+        "$type": "color"
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "#000000",
+        "$type": "color"
+      },
+      "secondary": {
+        "$value": "#7F7F7F",
+        "$type": "color"
+      },
+      "disabled": {
+        "$value": "#CCCCCC",
+        "$type": "color"
+      }
+    },
+    "background": {
+      "default": {
+        "$value": "#FFFFFF",
+        "$type": "color"
+      },
+      "paper": {
+        "$value": "#FFFFFF",
+        "$type": "color"
+      }
+    },
+    "action": {
+      "active": {
+        "$value": "rgba(0, 0, 0, 0.54)",
+        "$type": "color"
+      },
+      "hover": {
+        "$value": "rgba(0, 0, 0, 0.04)",
+        "$type": "color"
+      },
+      "hoverOpacity": {
+        "$value": "0.04",
+        "$type": "number"
+      },
+      "selected": {
+        "$value": "rgba(0, 0, 0, 0.08)",
+        "$type": "color"
+      },
+      "selectedOpacity": {
+        "$value": "0.08",
+        "$type": "number"
+      },
+      "disabled": {
+        "$value": "rgba(0, 0, 0, 0.26)",
+        "$type": "color"
+      },
+      "disabledBackground": {
+        "$value": "rgba(0, 0, 0, 0.12)",
+        "$type": "color"
+      },
+      "disabledOpacity": {
+        "$value": "0.38",
+        "$type": "number"
+      },
+      "focus": {
+        "$value": "rgba(0, 0, 0, 0.12)",
+        "$type": "color"
+      },
+      "focusOpacity": {
+        "$value": "0.12",
+        "$type": "number"
+      },
+      "activatedOpacity": {
+        "$value": "0.12",
+        "$type": "number"
+      }
+    },
+    "common": {
+      "black": {
+        "$value": "#000",
+        "$type": "color"
+      },
+      "white": {
+        "$value": "#fff",
+        "$type": "color"
+      }
+    },
+    "divider": {
+      "$value": "#CCCCCC",
+      "$type": "color"
+    },
+    "grey": {
+      "50": {
+        "$value": "#fafafa",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#f5f5f5",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#eeeeee",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#e0e0e0",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#bdbdbd",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#9e9e9e",
+        "$type": "color"
+      },
+      "600": {
+        "$value": "#757575",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#616161",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#424242",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#212121",
+        "$type": "color"
+      },
+      "A100": {
+        "$value": "#f5f5f5",
+        "$type": "color"
+      },
+      "A200": {
+        "$value": "#eeeeee",
+        "$type": "color"
+      },
+      "A400": {
+        "$value": "#bdbdbd",
+        "$type": "color"
+      },
+      "A700": {
+        "$value": "#616161",
+        "$type": "color"
+      }
+    }
+  },
+  "spacing": {
+    "1": {
+      "$value": "8px",
+      "$type": "dimension"
+    },
+    "2": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "3": {
+      "$value": "24px",
+      "$type": "dimension"
+    },
+    "4": {
+      "$value": "32px",
+      "$type": "dimension"
+    },
+    "5": {
+      "$value": "40px",
+      "$type": "dimension"
+    },
+    "6": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "8": {
+      "$value": "64px",
+      "$type": "dimension"
+    },
+    "10": {
+      "$value": "80px",
+      "$type": "dimension"
+    },
+    "unit": {
+      "$value": "8px",
+      "$type": "dimension",
+      "$description": "Base spacing unit. theme.spacing(n) = n * this value."
+    },
+    "0_5": {
+      "$value": "4px",
+      "$type": "dimension"
+    }
+  },
+  "radius": {
+    "default": {
+      "$value": "4px",
+      "$type": "dimension"
+    }
+  },
+  "typography": {
+    "h1": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "24px",
+        "fontWeight": 500,
+        "lineHeight": 1.167
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 6rem"
+    },
+    "h2": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "20px",
+        "fontWeight": 500,
+        "lineHeight": 1.2
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 3.75rem"
+    },
+    "h3": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": 500,
+        "lineHeight": 1.167
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 3rem"
+    },
+    "h4": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": 500,
+        "lineHeight": 1.235
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 2.125rem"
+    },
+    "h5": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": 400,
+        "lineHeight": 1.334
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 1.5rem"
+    },
+    "h6": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "18px",
+        "fontWeight": 400,
+        "lineHeight": 1.6
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 1.25rem"
+    },
+    "subtitle1": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1.75
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 1rem"
+    },
+    "subtitle2": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": 1.57
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 0.875rem"
+    },
+    "body1": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": 1.5
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 1rem"
+    },
+    "body2": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": 400,
+        "lineHeight": 1.43
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 0.875rem"
+    },
+    "button": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "14px",
+        "fontWeight": 500,
+        "lineHeight": 1.75,
+        "textTransform": "uppercase"
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 0.875rem"
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "lineHeight": 1.66
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 0.75rem"
+    },
+    "overline": {
+      "$value": {
+        "fontFamily": "IBM Plex Sans, Roboto, sans-serif",
+        "fontSize": "12px",
+        "fontWeight": 400,
+        "lineHeight": 2.66,
+        "textTransform": "uppercase"
+      },
+      "$type": "typography",
+      "$description": "original fontSize: 0.75rem"
+    },
+    "fontFamily": {
+      "$value": "IBM Plex Sans, Roboto, sans-serif",
+      "$type": "fontFamily"
+    },
+    "fontFamilyMonospaced": {
+      "$value": "IBM Plex Mono, Roboto Mono, monospace",
+      "$type": "fontFamily",
+      "$description": "Custom theme extension; used on Buttons and Chips."
+    },
+    "htmlFontSize": {
+      "$value": "16px",
+      "$type": "dimension"
+    },
+    "fontWeightBold": {
+      "$value": 500,
+      "$type": "number"
+    }
+  },
+  "shadow": {
+    "0": {
+      "$value": "none",
+      "$type": "shadow"
+    },
+    "1": {
+      "$value": "0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "2": {
+      "$value": "0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "3": {
+      "$value": "0px 3px 3px -2px rgba(0,0,0,0.2),0px 3px 4px 0px rgba(0,0,0,0.14),0px 1px 8px 0px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "4": {
+      "$value": "0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "5": {
+      "$value": "0px 3px 5px -1px rgba(0,0,0,0.2),0px 5px 8px 0px rgba(0,0,0,0.14),0px 1px 14px 0px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "6": {
+      "$value": "0px 3px 5px -1px rgba(0,0,0,0.2),0px 6px 10px 0px rgba(0,0,0,0.14),0px 1px 18px 0px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "7": {
+      "$value": "0px 4px 5px -2px rgba(0,0,0,0.2),0px 7px 10px 1px rgba(0,0,0,0.14),0px 2px 16px 1px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "8": {
+      "$value": "0px 5px 5px -3px rgba(0,0,0,0.2),0px 8px 10px 1px rgba(0,0,0,0.14),0px 3px 14px 2px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "9": {
+      "$value": "0px 5px 6px -3px rgba(0,0,0,0.2),0px 9px 12px 1px rgba(0,0,0,0.14),0px 3px 16px 2px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "10": {
+      "$value": "0px 6px 6px -3px rgba(0,0,0,0.2),0px 10px 14px 1px rgba(0,0,0,0.14),0px 4px 18px 3px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "11": {
+      "$value": "0px 6px 7px -4px rgba(0,0,0,0.2),0px 11px 15px 1px rgba(0,0,0,0.14),0px 4px 20px 3px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "12": {
+      "$value": "0px 7px 8px -4px rgba(0,0,0,0.2),0px 12px 17px 2px rgba(0,0,0,0.14),0px 5px 22px 4px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "13": {
+      "$value": "0px 7px 8px -4px rgba(0,0,0,0.2),0px 13px 19px 2px rgba(0,0,0,0.14),0px 5px 24px 4px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "14": {
+      "$value": "0px 7px 9px -4px rgba(0,0,0,0.2),0px 14px 21px 2px rgba(0,0,0,0.14),0px 5px 26px 4px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "15": {
+      "$value": "0px 8px 9px -5px rgba(0,0,0,0.2),0px 15px 22px 2px rgba(0,0,0,0.14),0px 6px 28px 5px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "16": {
+      "$value": "0px 8px 10px -5px rgba(0,0,0,0.2),0px 16px 24px 2px rgba(0,0,0,0.14),0px 6px 30px 5px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "17": {
+      "$value": "0px 8px 11px -5px rgba(0,0,0,0.2),0px 17px 26px 2px rgba(0,0,0,0.14),0px 6px 32px 5px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "18": {
+      "$value": "0px 9px 11px -5px rgba(0,0,0,0.2),0px 18px 28px 2px rgba(0,0,0,0.14),0px 7px 34px 6px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "19": {
+      "$value": "0px 9px 12px -6px rgba(0,0,0,0.2),0px 19px 29px 2px rgba(0,0,0,0.14),0px 7px 36px 6px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "20": {
+      "$value": "0px 10px 13px -6px rgba(0,0,0,0.2),0px 20px 31px 3px rgba(0,0,0,0.14),0px 8px 38px 7px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "21": {
+      "$value": "0px 10px 13px -6px rgba(0,0,0,0.2),0px 21px 33px 3px rgba(0,0,0,0.14),0px 8px 40px 7px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "22": {
+      "$value": "0px 10px 14px -6px rgba(0,0,0,0.2),0px 22px 35px 3px rgba(0,0,0,0.14),0px 8px 42px 7px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "23": {
+      "$value": "0px 11px 14px -7px rgba(0,0,0,0.2),0px 23px 36px 3px rgba(0,0,0,0.14),0px 9px 44px 8px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    },
+    "24": {
+      "$value": "0px 11px 15px -7px rgba(0,0,0,0.2),0px 24px 38px 3px rgba(0,0,0,0.14),0px 9px 46px 8px rgba(0,0,0,0.12)",
+      "$type": "shadow"
+    }
+  },
+  "breakpoint": {
+    "xs": {
+      "$value": "0px",
+      "$type": "dimension"
+    },
+    "sm": {
+      "$value": "600px",
+      "$type": "dimension"
+    },
+    "md": {
+      "$value": "900px",
+      "$type": "dimension"
+    },
+    "lg": {
+      "$value": "1280px",
+      "$type": "dimension"
+    },
+    "xl": {
+      "$value": "1536px",
+      "$type": "dimension"
+    }
+  },
+  "zIndex": {
+    "mobileStepper": {
+      "$value": 1000,
+      "$type": "number"
+    },
+    "fab": {
+      "$value": 1050,
+      "$type": "number"
+    },
+    "speedDial": {
+      "$value": 1050,
+      "$type": "number"
+    },
+    "appBar": {
+      "$value": 1100,
+      "$type": "number"
+    },
+    "drawer": {
+      "$value": 1200,
+      "$type": "number"
+    },
+    "modal": {
+      "$value": 1300,
+      "$type": "number"
+    },
+    "snackbar": {
+      "$value": 1400,
+      "$type": "number"
+    },
+    "tooltip": {
+      "$value": 1500,
+      "$type": "number"
+    }
+  }
+}
